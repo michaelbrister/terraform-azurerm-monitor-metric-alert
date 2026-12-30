@@ -6,7 +6,7 @@ Creates one static, dynamic or Application Insights availability rule. For avail
 
 ```hcl
 module "cpu_alert" {
-  source              = "../../tf-module-azurerm-monitor-metric-alert"
+  source              = "../../terraform-azurerm-monitor-metric-alert"
   workload            = "orders"
   environment         = "prod"
   resource_group_name = "rg-orders-prod"

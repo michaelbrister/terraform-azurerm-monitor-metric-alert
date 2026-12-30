@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-monitor-metric-alert/test
+module github.com/michaelbrister/terraform-azurerm-monitor-metric-alert/test
 
 go 1.26.0
 
